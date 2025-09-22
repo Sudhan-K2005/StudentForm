@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+    <div class="form-container">
+    <h1>STUDENT FORM</h1>
+    <form id="studentform">
+        <table>
+            <tr>
+                <td>Name</td> <td><input id="namebox" type="text"></td>
+            </tr>
+            <tr>
+                <td>Age</td> <td><input id="agebox" type="number"></td>
+            </tr>
+            <tr>
+                <td>Gender</td> 
+                <td class="gender-group">
+                <input type="radio" id="male" name="Gender">Male 
+                <input type="radio" id="female" name="Gender">Female
+                </td> 
+            </tr>
+            <tr>
+                <td>Course</td> 
+                <td>
+                    <select id="cousebox" name="course">
+                        <option>Python</option>
+                        <option>Javascript</option>
+                        <option>Java</option>
+                        <option>C++</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>E-mail</td><td><input id="emailbox" type="email"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button class="btn">Save</button></td>
+            </tr>
+        </table>
+    </form>
+</center>
+</div>
+<table id="container">
+<tr class="student-table">
+    <th>Name</th> <th>Age</th> <th>Gender</th> <th>Course</th> <th>email</th> <th>Action</th>
+</tr>
+</table>
+    <script src="node.js"></script>
+</body>
+</html>

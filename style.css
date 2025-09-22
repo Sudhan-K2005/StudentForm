@@ -1,0 +1,80 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.form-container{
+  border: 1px solid black;
+  padding: 12px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  width: 400px;
+  height: 350px;
+}
+h1{
+   text-align: center;
+   margin-bottom: 15px;
+   font-weight: bold;
+}
+table{
+  border-collapse: collapse;
+  width: 100px;
+  text-align: center;
+}
+td{
+  border: 1px solid black;
+  padding: 6px;
+  vertical-align: middle;
+}
+td:first-child{
+  width: 90px;
+  font-weight: bold;
+}
+.gender-group{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+input[type="text"],input[type="number"],input[type="email"],select{
+  
+  padding: 5px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+input[type="radio"]{
+  margin-left: 3px;
+}
+.btn{
+  width: 100%;
+  padding: 10px;
+  background: #98f1d0;
+  border: 1px solid black;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn:hover{
+  background: #7be3b8;
+}
+#container{
+  left: 50px;
+  padding: 10px;
+  margin: 10px;
+  font-weight: bold;
+  margin-top: 40px; 
+  display: none;
+}
+#container td{
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.student-table button{
+  background-color: red;
+  color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  border: none;
+}
